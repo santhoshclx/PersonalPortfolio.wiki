@@ -112,7 +112,6 @@ Mobile-friendly navigation with smooth transitions and active state management.
 ## 📞 Contact
 
 - **Email**: santhoshkumar007r@gmail.com
-- **Phone**: +91 86676 74914
 - **LinkedIn**: [santhoshkumar--r](https://www.linkedin.com/in/santhoshkumar--r/)
 - **GitHub**: [santhoshclx](https://github.com/santhoshclx)
 - **Medium**: [@santhoshkumar007r](https://medium.com/@santhoshkumar007r)
